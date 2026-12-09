@@ -1,7 +1,11 @@
 # BOI 2.0 · Demostración pública
 
-Abre el tablero con las credenciales de prueba que aparecen en la pantalla: cédula `0000000000` y contraseña `BOI-demo`. No uses datos reales. Este acceso solo controla el recorrido local de la demo: no compara identidades ni guarda o transmite lo que escribas. Los cambios de las fichas se guardan en el navegador.
+Cédula de prueba: 0000000000. Contraseña de prueba: BOI-demo. No introduzcas datos reales: el acceso es una simulación local, no verifica identidades ni guarda o transmite las credenciales introducidas.
 
-Recorrido: Inicio → Descubrimiento → Bandeja → Curaduría → Cola → Producción. Para registrar una ficha, usa un enlace de ejemplo terminado en .example, como https://convocatorias.example/fondo-01.
+Recorre Inicio, Descubrimiento, Oportunidades, Producción y Seguimiento. En Oportunidades, **Ver** selecciona la fila, **Ver convocatoria oficial** abre una ficha local de la fuente, y **Revisar y gestionar** abre la ficha de la oportunidad. En Producción, **Producir** abre los borradores de la oportunidad elegida.
 
-Esta es una demostración no oficial con convocatorias simuladas. No tiene acceso a cuentas, servicios, registros ni logotipos institucionales. No usa un servidor ni una base compartida. Puedes abrir index.html directamente o servirlo desde GitHub Pages.
+Seguimiento presenta registros anónimos de ejemplo, no personas reales. Puedes filtrar por oportunidad, etapa y categoría, abrir el historial de una persona de prueba, simular su postulación, resultado, beneficio y experiencia, y exportar los registros filtrados. Las cifras y visualizaciones se calculan a partir de esos registros.
+
+Todos los registros son simulados. Los cambios se guardan en el almacenamiento de este navegador, no en una base compartida. No se reciben postulaciones, publican contenidos ni envían notificaciones. No hay integración con cuentas, fuentes o sistemas institucionales. Los enlaces de ejemplo terminan en .example y se muestran en fichas locales.
+
+El archivo es autocontenido. Abre index.html sin servidor o publícalo como contenido estático en GitHub Pages.
