@@ -1,7 +1,7 @@
-# BOI 2.0 · Demo no oficial
+# BOI 2.0 · Demostración pública
 
-Abre index.html para recorrer Inicio, Descubrimiento, Bandeja, Curaduría, Cola y Producción. Selecciona un rol simulado: no se solicitan credenciales. Para registrar una ficha, usa un enlace de prueba terminado en .example, como https://convocatorias.example/fondo-01.
+Abre el tablero con las credenciales de prueba que aparecen en la pantalla: cédula `0000000000` y contraseña `BOI-demo`. No uses datos reales. Este acceso solo controla el recorrido local de la demo: no compara identidades ni guarda o transmite lo que escribas. Los cambios de las fichas se guardan en el navegador.
 
-Los registros y las publicaciones son ficticios. Los cambios se conservan en el almacenamiento del navegador cuando está habilitado. Los roles no son controles de seguridad reales y no existe una base compartida. No uses datos personales ni internos.
+Recorrido: Inicio → Descubrimiento → Bandeja → Curaduría → Cola → Producción. Para registrar una ficha, usa un enlace de ejemplo terminado en .example, como https://convocatorias.example/fondo-01.
 
-El archivo es autocontenido. Se puede publicar como contenido estático por sí solo, junto a .nojekyll. No usa logos institucionales, red externa, secretos, cuentas, ni la base de la Alcaldía.
+Esta es una demostración no oficial con convocatorias simuladas. No tiene acceso a cuentas, servicios, registros ni logotipos institucionales. No usa un servidor ni una base compartida. Puedes abrir index.html directamente o servirlo desde GitHub Pages.
